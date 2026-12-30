@@ -2,7 +2,7 @@
 
 An end-to-end Python & SQL forensic analytics and Anti-Money Laundering (AML) risk-scoring pipeline for Ethereum (`ETH`) and `ERC-20` stablecoins (`USDT`, `USDC`).
 
-This project adapts banking transaction monitoring controls—velocity profiling, sub-$10k structuring detection, VASP false-positive suppression, and link analysis—to public Ethereum blockchain data.
+This project adapts banking transaction monitoring controls, velocity profiling, sub-$10k structuring detection, VASP false-positive suppression, and link analysis—to public Ethereum blockchain data.
 
 ## Features
 - **Multi-Asset On-Chain Ingestion (`src/fetch_onchain.py`):** Pulls live `ETH` (`txlist`) and `ERC-20` (`tokentx`) transfers via Etherscan API V2, plus an offline multi-typology simulator.
